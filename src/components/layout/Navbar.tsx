@@ -1,5 +1,5 @@
 
-import { Button } from "./ui/button";
+import { Button } from "../ui/button";
 import { NavLink, useNavigate } from "react-router";
 
 function Navbar() {
